@@ -1,0 +1,18 @@
+{
+  "dataset": "CICIoT2023 group-aware V6 split",
+  "experiment": "group_aware_v7_equal_natural_sqrt_sampling",
+  "model": "Same tabular MLP architecture as V6",
+  "federated_method": "sample-count-weighted FedAvg, three clients",
+  "sampling": "50% natural class frequency + 50% square-root frequency",
+  "rounds": 10,
+  "local_steps_per_client_per_round": 300,
+  "batch_size": 256,
+  "learning_rate": 0.0003,
+  "seed": 42,
+  "best_round": 9,
+  "best_validation_balanced_score": 0.6340392373596551,
+  "checkpoint_selection": "0.5 * validation_accuracy + 0.5 * validation_macro_f1",
+  "test_data_accessed": false,
+  "scaler_fit": "training clients only",
+  "controlled_change_from_v6": "sampling mixture changed from 70/30 to 50/50; other training settings retained"
+}

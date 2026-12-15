@@ -49,3 +49,6 @@ data/
 *.pkl
 *.log
 
+
+# Ignore large generated diagnostic database
+results/independent_fl_v1/CICIoT2023/v6_overlap_diagnostic.sqlite

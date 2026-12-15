@@ -1,0 +1,262 @@
+{
+  "dataset": "CICIoT2023",
+  "experiment": "balanced_fl_v2",
+  "model": "Compact tabular MLP with sparse focal loss",
+  "federated_method": "sample-count-weighted FedAvg, three independent clients",
+  "sampling": "per-client square-root class-frequency sampling with replacement",
+  "loss": "sparse focal loss, gamma=1.5, capped inverse-square-root class sample weights",
+  "class_weight_min": 0.5,
+  "class_weight_max": 3.0,
+  "checkpoint_selection": "0.5 * validation_accuracy + 0.5 * validation_macro_f1",
+  "rounds": 5,
+  "local_steps_per_client_per_round": 200,
+  "batch_size": 256,
+  "learning_rate": 0.0003,
+  "seed": 42,
+  "feature_count": 39,
+  "class_count": 34,
+  "scaler_fit": "training clients only",
+  "test_used_for_selection": false,
+  "global_training_class_counts": {
+    "BENIGN": 73528,
+    "DDOS-ICMP_FLOOD": 481581,
+    "DDOS-UDP_FLOOD": 361838,
+    "DDOS-TCP_FLOOD": 301146,
+    "DDOS-PSHACK_FLOOD": 274000,
+    "DDOS-SYN_FLOOD": 271919,
+    "DDOS-RSTFINFLOOD": 270679,
+    "DDOS-SYNONYMOUSIP_FLOOD": 240951,
+    "DOS-UDP_FLOOD": 222080,
+    "DOS-TCP_FLOOD": 179404,
+    "DOS-SYN_FLOOD": 135706,
+    "MIRAI-GREETH_FLOOD": 66254,
+    "MIRAI-UDPPLAIN": 59687,
+    "MIRAI-GREIP_FLOOD": 50547,
+    "DDOS-ICMP_FRAGMENTATION": 30463,
+    "VULNERABILITYSCAN": 24925,
+    "MITM-ARPSPOOFING": 20575,
+    "DDOS-UDP_FRAGMENTATION": 19249,
+    "DDOS-ACK_FRAGMENTATION": 19062,
+    "DNS_SPOOFING": 11933,
+    "RECON-HOSTDISCOVERY": 9019,
+    "RECON-OSSCAN": 6515,
+    "RECON-PORTSCAN": 5535,
+    "DOS-HTTP_FLOOD": 4765,
+    "DDOS-HTTP_FLOOD": 1829,
+    "DDOS-SLOWLORIS": 1535,
+    "DICTIONARYBRUTEFORCE": 889,
+    "BROWSERHIJACKING": 422,
+    "COMMANDINJECTION": 379,
+    "SQLINJECTION": 352,
+    "XSS": 279,
+    "BACKDOOR_MALWARE": 205,
+    "RECON-PINGSWEEP": 149,
+    "UPLOADING_ATTACK": 87
+  },
+  "class_loss_weights": [
+    {
+      "class_id": 0,
+      "class_name": "BENIGN",
+      "training_records": 73528,
+      "loss_weight": 0.3506008982658386
+    },
+    {
+      "class_id": 1,
+      "class_name": "DDOS-ICMP_FLOOD",
+      "training_records": 481581,
+      "loss_weight": 0.3368619680404663
+    },
+    {
+      "class_id": 2,
+      "class_name": "DDOS-UDP_FLOOD",
+      "training_records": 361838,
+      "loss_weight": 0.3368619680404663
+    },
+    {
+      "class_id": 3,
+      "class_name": "DDOS-TCP_FLOOD",
+      "training_records": 301146,
+      "loss_weight": 0.3368619680404663
+    },
+    {
+      "class_id": 4,
+      "class_name": "DDOS-PSHACK_FLOOD",
+      "training_records": 274000,
+      "loss_weight": 0.3368619680404663
+    },
+    {
+      "class_id": 5,
+      "class_name": "DDOS-SYN_FLOOD",
+      "training_records": 271919,
+      "loss_weight": 0.3368619680404663
+    },
+    {
+      "class_id": 6,
+      "class_name": "DDOS-RSTFINFLOOD",
+      "training_records": 270679,
+      "loss_weight": 0.3368619680404663
+    },
+    {
+      "class_id": 7,
+      "class_name": "DDOS-SYNONYMOUSIP_FLOOD",
+      "training_records": 240951,
+      "loss_weight": 0.3368619680404663
+    },
+    {
+      "class_id": 8,
+      "class_name": "DOS-UDP_FLOOD",
+      "training_records": 222080,
+      "loss_weight": 0.3368619680404663
+    },
+    {
+      "class_id": 9,
+      "class_name": "DOS-TCP_FLOOD",
+      "training_records": 179404,
+      "loss_weight": 0.3368619680404663
+    },
+    {
+      "class_id": 10,
+      "class_name": "DOS-SYN_FLOOD",
+      "training_records": 135706,
+      "loss_weight": 0.3368619680404663
+    },
+    {
+      "class_id": 11,
+      "class_name": "MIRAI-GREETH_FLOOD",
+      "training_records": 66254,
+      "loss_weight": 0.3693459928035736
+    },
+    {
+      "class_id": 12,
+      "class_name": "MIRAI-UDPPLAIN",
+      "training_records": 59687,
+      "loss_weight": 0.38913431763648987
+    },
+    {
+      "class_id": 13,
+      "class_name": "MIRAI-GREIP_FLOOD",
+      "training_records": 50547,
+      "loss_weight": 0.4228552579879761
+    },
+    {
+      "class_id": 14,
+      "class_name": "DDOS-ICMP_FRAGMENTATION",
+      "training_records": 30463,
+      "loss_weight": 0.5446946024894714
+    },
+    {
+      "class_id": 15,
+      "class_name": "VULNERABILITYSCAN",
+      "training_records": 24925,
+      "loss_weight": 0.6021737456321716
+    },
+    {
+      "class_id": 16,
+      "class_name": "MITM-ARPSPOOFING",
+      "training_records": 20575,
+      "loss_weight": 0.6627801656723022
+    },
+    {
+      "class_id": 17,
+      "class_name": "DDOS-UDP_FRAGMENTATION",
+      "training_records": 19249,
+      "loss_weight": 0.6852283477783203
+    },
+    {
+      "class_id": 18,
+      "class_name": "DDOS-ACK_FRAGMENTATION",
+      "training_records": 19062,
+      "loss_weight": 0.6885812282562256
+    },
+    {
+      "class_id": 19,
+      "class_name": "DNS_SPOOFING",
+      "training_records": 11933,
+      "loss_weight": 0.8702911734580994
+    },
+    {
+      "class_id": 20,
+      "class_name": "RECON-HOSTDISCOVERY",
+      "training_records": 9019,
+      "loss_weight": 1.0010602474212646
+    },
+    {
+      "class_id": 21,
+      "class_name": "RECON-OSSCAN",
+      "training_records": 6515,
+      "loss_weight": 1.1778289079666138
+    },
+    {
+      "class_id": 22,
+      "class_name": "RECON-PORTSCAN",
+      "training_records": 5535,
+      "loss_weight": 1.2778520584106445
+    },
+    {
+      "class_id": 23,
+      "class_name": "DOS-HTTP_FLOOD",
+      "training_records": 4765,
+      "loss_weight": 1.3772348165512085
+    },
+    {
+      "class_id": 24,
+      "class_name": "DDOS-HTTP_FLOOD",
+      "training_records": 1829,
+      "loss_weight": 2.021171808242798
+    },
+    {
+      "class_id": 25,
+      "class_name": "DDOS-SLOWLORIS",
+      "training_records": 1535,
+      "loss_weight": 2.021171808242798
+    },
+    {
+      "class_id": 26,
+      "class_name": "DICTIONARYBRUTEFORCE",
+      "training_records": 889,
+      "loss_weight": 2.021171808242798
+    },
+    {
+      "class_id": 27,
+      "class_name": "BROWSERHIJACKING",
+      "training_records": 422,
+      "loss_weight": 2.021171808242798
+    },
+    {
+      "class_id": 28,
+      "class_name": "COMMANDINJECTION",
+      "training_records": 379,
+      "loss_weight": 2.021171808242798
+    },
+    {
+      "class_id": 29,
+      "class_name": "SQLINJECTION",
+      "training_records": 352,
+      "loss_weight": 2.021171808242798
+    },
+    {
+      "class_id": 30,
+      "class_name": "XSS",
+      "training_records": 279,
+      "loss_weight": 2.021171808242798
+    },
+    {
+      "class_id": 31,
+      "class_name": "BACKDOOR_MALWARE",
+      "training_records": 205,
+      "loss_weight": 2.021171808242798
+    },
+    {
+      "class_id": 32,
+      "class_name": "RECON-PINGSWEEP",
+      "training_records": 149,
+      "loss_weight": 2.021171808242798
+    },
+    {
+      "class_id": 33,
+      "class_name": "UPLOADING_ATTACK",
+      "training_records": 87,
+      "loss_weight": 2.021171808242798
+    }
+  ]
+}

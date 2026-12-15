@@ -1,0 +1,21 @@
+{
+  "loss": 0.484226744908961,
+  "accuracy": 0.7571314972732074,
+  "macro_precision": 0.5749472913798053,
+  "macro_recall": 0.5279585167970773,
+  "macro_f1": 0.5131420297256605,
+  "weighted_precision": 0.7630955932038684,
+  "weighted_recall": 0.7571314972732074,
+  "weighted_f1": 0.7381314861110974,
+  "dataset": "CICIoT2023",
+  "experiment": "group_aware_v7_equal_natural_sqrt_sampling",
+  "model": "Tabular MLP",
+  "federated_method": "sample-count-weighted FedAvg, three clients",
+  "best_round": 9,
+  "test_records": 674052,
+  "number_of_classes": 34,
+  "scaler_fit": "training clients only",
+  "sampling": "50% natural class frequency + 50% square-root frequency",
+  "checkpoint_selection": "0.5 * validation_accuracy + 0.5 * validation_macro_f1",
+  "test_used_for_selection": false
+}

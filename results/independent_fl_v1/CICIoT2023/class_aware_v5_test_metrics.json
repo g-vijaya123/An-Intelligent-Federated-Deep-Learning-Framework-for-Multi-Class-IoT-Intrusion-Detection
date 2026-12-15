@@ -1,0 +1,23 @@
+{
+  "loss": 0.48288556933403015,
+  "accuracy": 0.7543686679812335,
+  "macro_precision": 0.5478110714535541,
+  "macro_recall": 0.5071168468138164,
+  "macro_f1": 0.4952846771999866,
+  "weighted_precision": 0.7690234173521715,
+  "weighted_recall": 0.7543686679812335,
+  "weighted_f1": 0.7270535554515155,
+  "experiment": "CICIoT2023 V5 conservative class-aware FedAvg MLP",
+  "best_round": 8,
+  "selection_score": 0.624463839848605,
+  "test_records": 676522,
+  "num_classes": 34,
+  "num_features": 39,
+  "sampling_natural_mix": 0.85,
+  "sampling_sqrt_mix": 0.15000000000000002,
+  "clients": 3,
+  "rounds": 10,
+  "local_steps": 300,
+  "batch_size": 256,
+  "learning_rate": 0.0003
+}

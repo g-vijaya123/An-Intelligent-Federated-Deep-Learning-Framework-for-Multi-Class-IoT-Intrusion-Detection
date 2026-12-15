@@ -1,0 +1,17 @@
+{
+  "loss": 0.5028236649870588,
+  "accuracy": 0.7422330685476599,
+  "macro_f1": 0.5013264918697942,
+  "weighted_f1": 0.7239046833216581,
+  "dataset": "CICIoT2023",
+  "model": "Fast tabular MLP",
+  "federated_method": "sample-count-weighted FedAvg, three clients",
+  "best_round": 4,
+  "rounds": 5,
+  "local_steps_per_client_per_round": 200,
+  "batch_size": 256,
+  "learning_rate": 0.0005,
+  "test_records": 676522,
+  "number_of_classes": 34,
+  "scaler_fit": "training clients only"
+}

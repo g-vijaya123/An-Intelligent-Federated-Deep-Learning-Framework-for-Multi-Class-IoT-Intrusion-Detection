@@ -1,0 +1,16 @@
+{
+  "loss": 0.5084390640258789,
+  "accuracy": 0.7435101888778192,
+  "macro_precision": 0.5378304056392075,
+  "macro_recall": 0.5235464974963756,
+  "macro_f1": 0.509898852401591,
+  "weighted_precision": 0.7451480600377339,
+  "weighted_recall": 0.7435101888778192,
+  "weighted_f1": 0.73229225427581,
+  "best_round": 10,
+  "test_records": 676522,
+  "num_classes": 34,
+  "num_features": 39,
+  "selection_score": 0.6276071996582224,
+  "experiment": "CICIoT2023 class-aware federated MLP V4"
+}
